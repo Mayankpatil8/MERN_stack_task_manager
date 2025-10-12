@@ -129,6 +129,8 @@ const serverUrl = process.env.NEXT_PUBLIC_SERVER_URL;
     }
   };
 
+  
+
   // get user details
   const getUser = async () => {
     setLoading(true);
